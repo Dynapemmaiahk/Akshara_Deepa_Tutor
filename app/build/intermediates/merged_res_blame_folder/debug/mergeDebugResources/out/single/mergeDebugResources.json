@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/drawable_ic_home.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/layout_activity_login.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/navigation_nav_graph.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/drawable_ic_book.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/drawable/ic_book.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/layout_item_subject_mastery.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/item_subject_mastery.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/layout_fragment_dashboard.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/layout_fragment_syllabus.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/fragment_syllabus.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/drawable_ic_expand_more.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/drawable/ic_expand_more.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/layout_activity_splash.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/layout_item_chapter.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/item_chapter.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/layout_fragment_quiz_result.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/fragment_quiz_result.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/drawable_ic_radar.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/drawable/ic_radar.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/layout_item_review.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/item_review.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/layout_item_subject.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/item_subject.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/drawable_bg_badge.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/drawable/bg_badge.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/drawable_ic_app_logo.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/drawable/ic_app_logo.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/layout_fragment_strength_map.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/fragment_strength_map.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/layout_activity_main.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-debug-54:/layout_fragment_chapter_quiz.xml.flat",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/fragment_chapter_quiz.xml"
+    }
+]

@@ -1,0 +1,8 @@
+<!-- FILE: app/src/main/res/layout/item_chapter.xml -->
+<!-- PURPOSE: Chapter row with completion checkbox, mastery badge, and quiz action. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingVertical="8dp">
+    <com.google.android.material.checkbox.MaterialCheckBox android:id="@+id/chapterCheckbox" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/chapterTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textAppearance="?attr/textAppearanceBodyMedium" />
+    <TextView android:id="@+id/masteryBadge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_badge" android:textColor="@color/white" android:textSize="12sp" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/takeQuizButton" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/take_quiz" />
+</LinearLayout>

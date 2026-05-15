@@ -1,0 +1,5 @@
+<!-- FILE: app/src/main/res/drawable/ic_book.xml -->
+<!-- PURPOSE: Syllabus tab icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="@color/primary" android:pathData="M4,4.5C4,3.7 4.7,3 5.5,3H20v16H6.5C5.7,19 5,19.7 5,20.5S5.7,22 6.5,22H20v-2H6.5C6.2,20 6,19.8 6,19.5S6.2,19 6.5,19H20V3H5.5C4.7,3 4,3.7 4,4.5z"/>
+</vector>

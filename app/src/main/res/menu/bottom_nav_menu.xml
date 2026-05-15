@@ -1,0 +1,7 @@
+<!-- FILE: app/src/main/res/menu/bottom_nav_menu.xml -->
+<!-- PURPOSE: Bottom navigation destinations. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/syllabusFragment" android:icon="@drawable/ic_book" android:title="@string/syllabus" />
+    <item android:id="@+id/dashboardFragment" android:icon="@drawable/ic_home" android:title="@string/dashboard" />
+    <item android:id="@+id/strengthMapFragment" android:icon="@drawable/ic_radar" android:title="@string/strength_map" />
+</menu>

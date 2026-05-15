@@ -1,0 +1,8 @@
+<!-- FILE: app/src/main/res/layout/fragment_strength_map.xml -->
+<!-- PURPOSE: Strength map radar chart and subject mastery list. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:title="@string/strength_map" />
+    <com.github.mikephil.charting.charts.RadarChart android:id="@+id/radarChart" android:layout_width="match_parent" android:layout_height="300dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16dp" android:text="@string/subject_performance" android:textAppearance="?attr/textAppearanceTitleMedium" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/masteryRecyclerView" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:padding="12dp" />
+</LinearLayout>

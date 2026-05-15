@@ -1,0 +1,17 @@
+<!-- FILE: app/src/main/res/layout/fragment_quiz_result.xml -->
+<!-- PURPOSE: Quiz score summary and answer review list. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp">
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="8dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:padding="18dp">
+            <TextView android:id="@+id/scoreText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceDisplaySmall" />
+            <com.google.android.material.progressindicator.CircularProgressIndicator android:id="@+id/scoreProgress" android:layout_width="80dp" android:layout_height="80dp" android:layout_marginTop="12dp" android:max="100" />
+            <TextView android:id="@+id/timeTakenText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" />
+            <TextView android:id="@+id/masteryBadge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:background="@drawable/bg_badge" android:textColor="@color/white" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/reviewRecyclerView" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginTop="12dp" android:layout_weight="1" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <com.google.android.material.button.MaterialButton android:id="@+id/retakeButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/retake_quiz" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/backButton" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:layout_weight="1" android:text="@string/back_to_syllabus" />
+    </LinearLayout>
+</LinearLayout>

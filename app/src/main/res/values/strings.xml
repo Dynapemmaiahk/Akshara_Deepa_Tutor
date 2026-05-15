@@ -1,0 +1,60 @@
+<!-- FILE: app/src/main/res/values/strings.xml -->
+<!-- PURPOSE: All user-facing strings for offline localization-safe UI. -->
+<resources>
+    <string name="app_name">Akshara-Deepa Tutor</string>
+    <string name="app_tagline">Learn daily. Master steadily.</string>
+    <string name="login_title">Create your study profile</string>
+    <string name="full_name">Full Name</string>
+    <string name="class_label">Class</string>
+    <string name="class_default">10th</string>
+    <string name="subjects_label">Subjects</string>
+    <string name="science">Science</string>
+    <string name="mathematics">Mathematics</string>
+    <string name="social_studies">Social Studies</string>
+    <string name="daily_goal">Daily goal</string>
+    <string name="pick_reminder_time">Pick reminder time</string>
+    <string name="reminder_time_format">%1$02d:%2$02d</string>
+    <string name="start_learning">Start Learning</string>
+    <string name="name_required">Please enter your name</string>
+    <string name="select_subject">Choose at least one subject</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="syllabus">Syllabus</string>
+    <string name="strength_map">Strength Map</string>
+    <string name="subjects">Subjects</string>
+    <string name="quiz">Quiz</string>
+    <string name="good_morning">Good morning, %1$s!</string>
+    <string name="chapters_completed">%1$d of %2$d chapters completed</string>
+    <string name="streak_label">%1$d day streak</string>
+    <string name="gap_alert">%1$s needs attention</string>
+    <string name="practice_now">Practice Now</string>
+    <string name="take_quiz">Take Quiz</string>
+    <string name="chapter_count">%1$d/%2$d chapters</string>
+    <string name="needs_focus">Needs focus</string>
+    <string name="improving">Improving</string>
+    <string name="mastered">Mastered</string>
+    <string name="next_question">Next Question</string>
+    <string name="quiz_result">Quiz Result</string>
+    <string name="score_format">%1$d / %2$d</string>
+    <string name="time_taken">Time taken: %1$ds</string>
+    <string name="student_answer">Your answer: %1$s</string>
+    <string name="correct_answer">Correct answer: %1$s</string>
+    <string name="option_format">%1$s. %2$s</string>
+    <string name="no_answer">-</string>
+    <string name="retake_quiz">Retake Quiz</string>
+    <string name="back_to_syllabus">Back to Syllabus</string>
+    <string name="subject_performance">Your Subject Performance</string>
+    <string name="strongest_format">Strongest: %1$s</string>
+    <string name="weakest_format">Needs focus: %1$s</string>
+    <string name="mastery_percent">%1$.0f%%</string>
+    <string name="notification_channel_name">Study reminders</string>
+    <string name="notification_title">Time to study!</string>
+    <string name="notification_body">Complete your daily chapter - Akshara-Deepa Tutor</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="question_number">Q%1$d.</string>
+    <string-array name="daily_goal_options">
+        <item>15 min</item>
+        <item>30 min</item>
+        <item>45 min</item>
+        <item>60 min</item>
+    </string-array>
+</resources>

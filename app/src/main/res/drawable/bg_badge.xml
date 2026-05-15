@@ -1,0 +1,7 @@
+<!-- FILE: app/src/main/res/drawable/bg_badge.xml -->
+<!-- PURPOSE: Rounded badge background using primary container color. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/primary" />
+    <corners android:radius="16dp" />
+    <padding android:left="10dp" android:right="10dp" android:top="4dp" android:bottom="4dp" />
+</shape>

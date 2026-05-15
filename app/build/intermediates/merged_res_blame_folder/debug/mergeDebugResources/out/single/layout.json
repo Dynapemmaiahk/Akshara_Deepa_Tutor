@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.aksharadeeptutor.app-mergeDebugResources-53:/layout/activity_main.xml",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-mergeDebugResources-53:/layout/item_chapter.xml",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/item_chapter.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-mergeDebugResources-53:/layout/activity_login.xml",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-mergeDebugResources-53:/layout/item_review.xml",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/item_review.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-mergeDebugResources-53:/layout/fragment_syllabus.xml",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/fragment_syllabus.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-mergeDebugResources-53:/layout/item_subject.xml",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/item_subject.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-mergeDebugResources-53:/layout/fragment_quiz_result.xml",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/fragment_quiz_result.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-mergeDebugResources-53:/layout/fragment_dashboard.xml",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-mergeDebugResources-53:/layout/fragment_chapter_quiz.xml",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/fragment_chapter_quiz.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-mergeDebugResources-53:/layout/item_subject_mastery.xml",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/item_subject_mastery.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-mergeDebugResources-53:/layout/fragment_strength_map.xml",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/fragment_strength_map.xml"
+    },
+    {
+        "merged": "com.aksharadeeptutor.app-mergeDebugResources-53:/layout/activity_splash.xml",
+        "source": "com.aksharadeeptutor.app-main-56:/layout/activity_splash.xml"
+    }
+]

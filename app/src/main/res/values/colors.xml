@@ -1,0 +1,21 @@
+<!-- FILE: app/src/main/res/values/colors.xml -->
+<!-- PURPOSE: Central Material color palette and mastery state colors. -->
+<resources>
+    <color name="primary">#1D9E75</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#D7F5E8</color>
+    <color name="on_primary_container">#052117</color>
+    <color name="secondary">#47675A</color>
+    <color name="surface">#FFFBFE</color>
+    <color name="surface_variant">#E8EFEA</color>
+    <color name="on_surface">#1A1C1A</color>
+    <color name="outline">#738078</color>
+    <color name="mastery_red">#E24B4A</color>
+    <color name="mastery_red_text">#FCEBEB</color>
+    <color name="mastery_amber">#EF9F27</color>
+    <color name="mastery_amber_text">#FAEEDA</color>
+    <color name="mastery_green">#639922</color>
+    <color name="mastery_green_text">#EAF3DE</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
